@@ -8,6 +8,8 @@
 
 **Rust + Axum** · **React + TypeScript** · **MySQL/MariaDB** · **MQTT**
 
+**License:** [Apache-2.0](LICENSE)
+
 Manage configuration in a dashboard, select one or many players, deliver the complete JSON over MQTT, and see each player's acknowledgment.
 
 </div>
@@ -26,6 +28,7 @@ Manage configuration in a dashboard, select one or many players, deliver the com
 - [Send your first configuration](#-send-your-first-configuration)
 - [MQTT topics and API](#-mqtt-topics-and-api)
 - [Security](#-security)
+- [License](#-license)
 - [Verification and troubleshooting](#-verification-and-troubleshooting)
 - [Project layout](#-project-layout)
 
@@ -284,6 +287,10 @@ Log in with `POST /api/v1/auth/login` and body `{"email":"...","password":"..."}
 
 Do not commit `.env`, database dumps, broker passwords, or encryption keys. The project `.gitignore` already excludes `.env`.
 
+## 📜 License
+
+Nodara's original code and documentation in this repository are provided under the [Apache License, Version 2.0](LICENSE). Third-party dependencies retain their own licenses. This repository's license does not cover separate Android player projects.
+
 ## 🧪 Verification and troubleshooting
 
 **Backend**, starting at the project root:
@@ -328,6 +335,7 @@ remote-config-platform/
 │   └── dashboard/           # React, Vite, admin screens
 │       └── src/
 ├── docs/                    # Local technical documentation
+├── LICENSE                  # Apache License 2.0
 ├── README.md                # English
 └── README.id.md             # Bahasa Indonesia
 ```

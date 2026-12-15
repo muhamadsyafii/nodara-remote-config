@@ -8,6 +8,8 @@
 
 **Rust + Axum** · **React + TypeScript** · **MySQL/MariaDB** · **MQTT**
 
+**Lisensi:** [Apache-2.0](LICENSE)
+
 Kelola konfigurasi dari dashboard, pilih satu atau banyak player, kirim JSON lengkap melalui MQTT, lalu lihat konfirmasi dari player.
 
 </div>
@@ -26,6 +28,7 @@ Kelola konfigurasi dari dashboard, pilih satu atau banyak player, kirim JSON len
 - [Kirim config pertama](#-kirim-config-pertama)
 - [Topik MQTT dan API](#-topik-mqtt-dan-api)
 - [Keamanan](#-keamanan)
+- [Lisensi](#-lisensi)
 - [Pengujian dan troubleshooting](#-pengujian-dan-troubleshooting)
 - [Struktur proyek](#-struktur-proyek)
 
@@ -282,6 +285,10 @@ Login menggunakan `POST /api/v1/auth/login` dengan body `{"email":"...","passwor
 
 Jangan commit `.env`, dump database, password broker, atau kunci enkripsi. `.env` sudah termasuk dalam `.gitignore`.
 
+## 📜 Lisensi
+
+Kode dan dokumentasi asli Nodara dalam repositori ini tersedia dengan [Apache License, Version 2.0](LICENSE). Dependensi pihak ketiga tetap memakai lisensinya masing-masing. Lisensi repositori ini tidak mencakup proyek Android player yang terpisah.
+
 ## 🧪 Pengujian dan troubleshooting
 
 **Backend**, jalankan dari root proyek:
@@ -326,6 +333,7 @@ remote-config-platform/
 │   └── dashboard/           # React, Vite, halaman admin
 │       └── src/
 ├── docs/                    # Dokumen teknis lokal
+├── LICENSE                  # Apache License 2.0
 ├── README.md                # English
 └── README.id.md             # Bahasa Indonesia
 ```
